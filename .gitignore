@@ -1,0 +1,46 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.db
+*.pdb
+*_i.c
+*_p.c
+*.ilk
+*.obj
+*.pch
+*.pyo
+*.pyc
+*_i.obj
+*_p.obj
+*.log
+
+# Build result
+bin/
+obj/
+Debug/
+Release/
+
+# NuGet
+packages/
+*.nupkg
+
+# Others
+*.tmp
+*.temp
+*.vspscc
+*.vssscc
+*.sdf
+*.opendb
+*.v12.suo
+FileContentIndex/
+
+
+.vs/
+*.vsidx
+*.user
+bin/
+obj/
+packages/
+
